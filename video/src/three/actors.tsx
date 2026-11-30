@@ -134,8 +134,8 @@ export const GiantEye: React.FC<{ position: [number, number, number]; rotation?:
 };
 
 /* ---------- Щупальце (сужающаяся труба по анимированной кривой) ---------- */
-export const Tentacle: React.FC<{ t: number; base: [number, number, number]; dir?: [number, number, number]; length?: number; r0?: number; seed?: number; color?: string; curl?: number }> = ({
-  t, base, dir = [0, 1, 0], length = 40, r0 = 2.2, seed = 0, color = "#5b1f2e", curl = 1,
+export const Tentacle: React.FC<{ t: number; base: [number, number, number]; dir?: [number, number, number]; length?: number; r0?: number; seed?: number; color?: string; curl?: number; suckerSide?: number }> = ({
+  t, base, dir = [0, 1, 0], length = 40, r0 = 2.2, seed = 0, color = "#5b1f2e", curl = 1, suckerSide = 1,
 }) => {
   const N = 14;
   const pts: THREE.Vector3[] = [];
@@ -163,17 +163,19 @@ export const Tentacle: React.FC<{ t: number; base: [number, number, number]; dir
   g.computeVertexNormals();
   // присоски
   const suckers: THREE.Vector3[] = [];
-  for (let i = 6; i < seg - 6; i += 5) {
+  for (let i = 4; i < seg - 4; i += 3) {
     const c = curve.getPointAt(i / seg); const tg = curve.getTangentAt(i / seg);
-    const n = new THREE.Vector3().crossVectors(tg, side).normalize();
+    const n = new THREE.Vector3().crossVectors(tg, side).normalize().multiplyScalar(suckerSide);
+    const sd = new THREE.Vector3().crossVectors(n, tg).normalize();
     const r = r0 * Math.pow(1 - (i / seg) * 0.94, 1.2);
-    suckers.push(c.clone().addScaledVector(n, r * 0.92));
+    const o = (i % 2 ? 0.38 : -0.38) * r;
+    suckers.push(c.clone().addScaledVector(n, r * 0.9).addScaledVector(sd, o));
   }
   return (
     <group>
       <mesh geometry={g}><meshStandardMaterial color={color} roughness={0.45} metalness={0.05} /></mesh>
       {suckers.map((s, i) => (
-        <mesh key={i} position={s}><sphereGeometry args={[r0 * 0.28 * (1 - i / suckers.length * 0.8), 10, 8]} /><meshStandardMaterial color="#e7b8b0" roughness={0.6} /></mesh>
+        <mesh key={i} position={s}><sphereGeometry args={[r0 * 0.22 * (1 - i / suckers.length * 0.85), 10, 8]} /><meshStandardMaterial color="#e7b8b0" roughness={0.6} /></mesh>
       ))}
     </group>
   );

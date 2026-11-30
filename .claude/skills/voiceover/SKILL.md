@@ -24,7 +24,8 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
 ```
 
 ### Голоса (английский)
-- `bm_george` — британский, «документалка», **по умолчанию**.
+- **По умолчанию — смесь `bm_george:0.65+am_onyx:0.2+am_michael:0.15`**, тон `pitch: 0.96`, `breath: true` (чистый george звучит «ИИшно» — так сказал пользователь).
+- `bm_george` — британский, «документалка».
 - `am_michael` — американский, тёплый, спокойный.
 - `am_onyx` — ниже и мрачнее (для жутких моментов).
 - `bm_fable`, `am_fenrir` — альтернативы.
@@ -46,7 +47,9 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do
 ```bash
 python3 -I .claude/skills/voiceover/tts.py <lines.json> <папка_модели> <out_audio_dir> <out_timing.json>
 ```
-`lines.json`: `{"voice":"bm_george","speed":0.9,"clips":{"A":[{"start":0.5,"text":"...","speed":0.92}]}}`.
+`lines.json`: `{"voice":"bm_george:0.65+am_onyx:0.2+am_michael:0.15","speed":0.9,"pitch":0.96,"breath":true,"clips":{"A":[{"start":0.5,"text":"...","speed":0.92}]}}`.
+Смесь голосов, паузы между предложениями (0.42 с) и частями фразы (0.16 с), понижение тона без изменения
+скорости и тихий вдох перед фразой делают голос заметно живее. `start` — начало речи, файл стартует на длину вдоха раньше (`fileStart`).
 Результат — WAV на фразу (48 kHz, стерео) + JSON с `start`/`dur` для субтитров.
 
 Обработка внутри скрипта (документальный тембр): срез ниже 70 Гц, тепло +3 дБ на 160 Гц,

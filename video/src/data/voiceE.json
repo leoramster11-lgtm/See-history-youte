@@ -1,0 +1,28 @@
+{
+ "E": [
+  {
+   "text": "Ten thousand meters down... something touched the hull.",
+   "start": 0.45,
+   "fileStart": 0.03,
+   "speechDur": 3.769,
+   "dur": 3.769,
+   "file": "voice_E0.wav"
+  },
+  {
+   "text": "Sonar said it was forty meters long.",
+   "start": 4.65,
+   "fileStart": 4.23,
+   "speechDur": 2.655,
+   "dur": 2.655,
+   "file": "voice_E1.wav"
+  },
+  {
+   "text": "And it was not alone.",
+   "start": 7.6,
+   "fileStart": 7.18,
+   "speechDur": 1.927,
+   "dur": 1.927,
+   "file": "voice_E2.wav"
+  }
+ ]
+}

@@ -1,12 +1,13 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import voiceData from "../data/voice.json";
+import voiceE from "../data/voiceE.json";
 import { rng } from "../lib/util";
 
-type Line = { text: string; start: number; dur: number; file: string };
-export const voiceLines = (clip: string): Line[] => (voiceData as Record<string, Line[]>)[clip] ?? [];
+type Line = { text: string; start: number; dur: number; file: string; fileStart?: number };
+export const voiceLines = (clip: string): Line[] => ({ ...(voiceData as Record<string, Line[]>), ...(voiceE as Record<string, Line[]>) })[clip] ?? [];
 
-const HILITE = /^(Everest|Mariana|Trench\.?|1960,?|kilometers|meters|forty|Eleven|crush|moving\.?|nothing\.?|deeper|bottom\.?|sonar)$/i;
+const HILITE = /^(hull\.?|alone\.?|Everest|Mariana|Trench\.?|1960,?|kilometers|meters|forty|Eleven|crush|moving\.?|nothing\.?|deeper|bottom\.?|sonar)$/i;
 
 /* ---------- Голос: фразы + английские субтитры снизу ---------- */
 export const VoiceAndSubs: React.FC<{ clip: string }> = ({ clip }) => {
@@ -15,7 +16,7 @@ export const VoiceAndSubs: React.FC<{ clip: string }> = ({ clip }) => {
   return (
     <>
       {lines.map((l, i) => (
-        <Sequence key={i} from={Math.round(l.start * fps)} durationInFrames={Math.round((l.dur + 0.25) * fps)} layout="none">
+        <Sequence key={i} from={Math.round((l.fileStart ?? l.start) * fps)} durationInFrames={Math.round((l.dur + 0.7) * fps)} layout="none">
           <Audio src={staticFile(`audio/${l.file}`)} volume={1} />
         </Sequence>
       ))}

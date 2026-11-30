@@ -1,0 +1,25 @@
+{
+ "voice": "bm_george:0.65+am_onyx:0.2+am_michael:0.15",
+ "speed": 0.9,
+ "pitch": 0.96,
+ "breath": true,
+ "clips": {
+  "E": [
+   {
+    "start": 0.45,
+    "text": "Ten thousand meters down... something touched the hull.",
+    "speed": 0.9
+   },
+   {
+    "start": 4.65,
+    "text": "Sonar said it was forty meters long.",
+    "speed": 0.93
+   },
+   {
+    "start": 7.6,
+    "text": "And it was not alone.",
+    "speed": 0.86
+   }
+  ]
+ }
+}
