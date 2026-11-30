@@ -1,0 +1,39 @@
+[whispers] Your lights are bothering it.
+[shouting] A tentacle slams into your dome!
+[panicked] Then another. Hooks drag across the glass.
+[fast, panicked] It's wrapping around your sub. The arms find the frame… the cable… the lights.
+[urgent] An alarm goes off. Cable load rising.
+[urgent, fast] You have seconds. Dump ballast and shoot to the surface? Fight back with the robot arm? Or hit it with every light you've got?
+[shouting] You hit the strobes!
+[intense] To an animal that has spent its whole life in the dark, that's like a bomb going off.
+[relieved] It lets go, and vanishes into a cloud of its own ink.
+[ominous, slow] But it wasn't running from you.
+
+[whispers] Something else is coming. And your sonar can hear it.
+[whispers] Click. [pause] Click. [pause] Click.
+[awed] A sperm whale. The loudest animal on Earth.
+[intense] Its clicks hit two hundred thirty decibels. Up close, that sound can make your whole body vibrate.
+[impressed] It's eighteen meters long, and weighs as much as four school buses.
+A third of its body is its head. And inside sits the biggest brain of any animal that has ever lived. Eight kilograms. [playful] Yours? About one and a half.
+[softly, amazed] And when they sleep, they hang straight up and down in the water. Like giant tree trunks floating in the dark.
+[impressed] And it dove here, two kilometers down, on a single breath.
+[playful] Try it. Hold your breath. [pause] Right now.
+[long pause] Most people give up in under a minute.
+[amazed] A sperm whale can stay down for more than an hour.
+[ominous] It came down here for one thing. The same thing you came for.
+[tense] As it closes in, the clicks speed up into a buzz. It can see the squid in total darkness. With sound.
+[dramatic] This is the fight no human has ever witnessed.
+[serious] We only know it happens because of what's left behind.
+Sperm whales come up covered in scars. Rings from suckers. Long gashes from hooks.
+[mysterious] And inside their stomachs, scientists find beaks. [pause] Thousands of them.
+[matter-of-fact] Squid flesh digests. Beaks don't.
+[dramatic] Down here, the colossal squid is a monster. [pause] To a sperm whale… [deadpan] it's dinner.
+
+[calm] Your batteries are running low. Time to go up.
+[thoughtful] And on the way, you realize something. In all of human history, this animal has almost never been seen alive.
+The first video of a living colossal squid in the deep was filmed in twenty twenty-five. [softly] It was a baby. About as long as a ruler.
+[mysterious, slow] The giants are still down there. In the dark. Watching. With eyes bigger than basketballs.
+[whispers] And they've probably already seen you.
+
+[excited] Next time: a fish that hunts with a glowing lure… [mysterious] and whose males fuse into the female's body. [whispers] Forever.
+
