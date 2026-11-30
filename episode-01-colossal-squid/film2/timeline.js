@@ -2,12 +2,19 @@
 // One file drives picture, motion graphics, sound cues and the voice-over script.
 // b(vo, shots, opts): shots = [[name, params, weight?], ...] — each beat is cut into its shots (fast cutting).
 // mg = motion-graphics items, times in seconds from beat start.
+import { VODUR } from './votimes.js';
 export const BEATS = [];
 let T = 0, SC = '';
 const scene = n => (SC = n);
 function b(vo, shots, o = {}) {
   const words = vo ? vo.split(/\s+/).length : 0;
-  const dur = Math.max(o.min ?? 2.2, words / 2.55 + 0.45);
+  const natural = Math.max(o.min ?? 2.2, words / 2.55 + 0.45);
+  const dur = VODUR[BEATS.length] ?? natural, k = dur / natural;
+  // keep sounds and graphics in step with the voice: scale beat-local times
+  if (k !== 1) {
+    o.sfx = (o.sfx || []).map(s => { const c = s.slice(); c[1] *= k; return c; });
+    o.mg = (o.mg || []).map(m => { const c = { ...m }; for (const f of ['at', 'pickAt', 'len']) if (c[f] != null) c[f] *= k; return c; });
+  }
   const list = shots.map(s => (typeof s === 'string' ? [s, {}, 1] : [s[0], s[1] || {}, s[2] ?? 1]));
   const wsum = list.reduce((a, s) => a + s[2], 0);
   let acc = 0;
