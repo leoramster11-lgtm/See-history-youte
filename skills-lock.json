@@ -15,6 +15,20 @@
       "skillPath": "skills/production/content-formats/documentary-montage-production/SKILL.md",
       "computedHash": "9f43476371fc406dd450389e8cfe7687b916cfbc80c7a8e91ddc17769b9d0b06"
     },
+    "ffmpeg": {
+      "source": "digitalsamba/agent-video-toolkit",
+      "commit": "fb13fbdc2ecfa8a82f8a6d413416d497638f8cb3",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ffmpeg/SKILL.md",
+      "computedHash": "8eb6151a44cc631404ab9c718bbc8552f6422b3ea44292cf47fc5d04c770014f"
+    },
+    "motion-design": {
+      "source": "lottiefiles/motion-design-skill",
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "sourceType": "github",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "computedHash": "be5bc38a720ec04b0c78ebf33b30e2bc8fde2d0cb3c5d4f37d383059d341802f"
+    },
     "remotion-best-practices": {
       "source": "remotion-dev/skills",
       "sourceType": "github",
@@ -27,6 +41,13 @@
       "sourceType": "github",
       "skillPath": "skills/skill-creator/SKILL.md",
       "computedHash": "2d7f889e6ae93c6c27d699856942c336b5b8644537496987d5571043d059b1dc"
+    },
+    "svg-character-animation": {
+      "source": "OpenMontageInc/OpenMontage",
+      "commit": "2e003e65fa99a0f329478a2c1cdcf26bc481933a",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/svg-character-animation/SKILL.md",
+      "computedHash": "f97194f882d070bb45b0f75730944ed166a885c143883d595e433da81f1ccf69"
     },
     "text-to-speech": {
       "source": "elevenlabs/skills",
