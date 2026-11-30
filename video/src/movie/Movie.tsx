@@ -140,7 +140,10 @@ export const ShotView: React.FC<{ s: Shot }> = ({ s }) => {
       </>
     );
   } else {
-    body = <Info kind={s.kind} p={s.p} lt={lt} dur={dur} />;
+    // для разбитых фраз инфографика продолжает анимацию, а не начинает заново
+    const first = shots.find((x) => x.line === s.line)!;
+    const last = [...shots].reverse().find((x) => x.line === s.line)!;
+    body = <Info kind={s.kind} p={s.p} lt={lt + (s.start - first.start)} dur={last.end - first.start} />;
   }
   const fadeIn = interpolate(lt, [0, 0.12], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
