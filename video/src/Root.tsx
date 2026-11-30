@@ -1,0 +1,16 @@
+import React from "react";
+import { Composition } from "remotion";
+import { ClipA } from "./clips/ClipA";
+import { ClipB } from "./clips/ClipB";
+import { ClipC } from "./clips/ClipC";
+import { ClipD } from "./clips/ClipD";
+
+const common = { fps: 60, width: 1920, height: 1080, durationInFrames: 600 };
+export const Root: React.FC = () => (
+  <>
+    <Composition id="A-Surface-Dive" component={ClipA} {...common} />
+    <Composition id="B-Abyss" component={ClipB} {...common} />
+    <Composition id="C-Everest" component={ClipC} {...common} />
+    <Composition id="D-Sonar-1960" component={ClipD} {...common} />
+  </>
+);
