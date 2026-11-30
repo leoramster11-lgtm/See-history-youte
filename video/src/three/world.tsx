@@ -33,7 +33,7 @@ const waveH = (x: number, z: number, t: number) =>
   0.22 * Math.sin((x + z) * 0.37 + t * 1.9) +
   0.08 * Math.sin(x * 1.1 - z * 0.9 + t * 3.1);
 
-export const Ocean: React.FC<{ t: number; size?: number; seg?: number; y?: number; under?: boolean }> = ({ t, size = 520, seg = 260, y = 0, under = false }) => {
+export const Ocean: React.FC<{ t: number; size?: number; seg?: number; y?: number; under?: boolean; storm?: number }> = ({ t, size = 520, seg = 260, y = 0, under = false, storm = 0 }) => {
   const geo = useMemo(() => {
     const g = new THREE.PlaneGeometry(size, size, seg, seg);
     g.rotateX(-Math.PI / 2);
@@ -42,7 +42,8 @@ export const Ocean: React.FC<{ t: number; size?: number; seg?: number; y?: numbe
   }, [size, seg]);
   const pos = geo.attributes.position as THREE.BufferAttribute;
   const col = geo.attributes.color as THREE.BufferAttribute;
-  const deep = new THREE.Color("#0b6f8f"), mid = new THREE.Color("#19b6c9"), lite = new THREE.Color("#7ff0e6"), foam = new THREE.Color("#ffffff");
+  const gray = new THREE.Color("#2b3a44"), sk = Math.min(1, storm * 0.6);
+  const deep = new THREE.Color("#0b6f8f").lerp(gray, sk), mid = new THREE.Color("#19b6c9").lerp(gray, sk * 0.85), lite = new THREE.Color("#7ff0e6").lerp(new THREE.Color("#8a9ca6"), sk * 0.8), foam = new THREE.Color("#ffffff");
   const tmp = new THREE.Color();
   for (let i = 0; i < pos.count; i++) {
     const x = pos.getX(i), z = pos.getZ(i);
@@ -65,7 +66,7 @@ export const Ocean: React.FC<{ t: number; size?: number; seg?: number; y?: numbe
       {!under && (
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, y - 0.6, 0]}>
           <circleGeometry args={[2400, 64]} />
-          <meshStandardMaterial color="#1a9fb8" roughness={0.25} />
+          <meshStandardMaterial color={storm ? "#2b3d48" : "#1a9fb8"} roughness={0.25} />
         </mesh>
       )}
     </group>
@@ -287,11 +288,12 @@ export const RockWall: React.FC<{ position: [number, number, number]; rotation?:
 };
 
 /* ---------- Дно с илом ---------- */
+export const floorH = (x: number, z: number) => fbm(x * 0.05, z * 0.05) * 3;
 export const SeaFloor: React.FC<{ y: number; color?: string; size?: number }> = ({ y, color = "#3b3a36", size = 400 }) => {
   const geo = useMemo(() => {
     const g = new THREE.PlaneGeometry(size, size, 140, 140); g.rotateX(-Math.PI / 2);
     const p = g.attributes.position as THREE.BufferAttribute;
-    for (let i = 0; i < p.count; i++) p.setY(i, fbm(p.getX(i) * 0.05, p.getZ(i) * 0.05) * 3);
+    for (let i = 0; i < p.count; i++) p.setY(i, floorH(p.getX(i), p.getZ(i)));
     g.computeVertexNormals(); return g;
   }, [size]);
   return <mesh geometry={geo} position={[0, y, 0]}><meshStandardMaterial color={color} roughness={1} /></mesh>;

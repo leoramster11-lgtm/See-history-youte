@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import * as THREE from "three";
-import { Beam, Particles } from "./world";
+import { Beam, Particles, floorH } from "./world";
 import { Tentacle } from "./actors";
 import { rng } from "../lib/util";
 
@@ -138,7 +138,8 @@ export const GiantSquid: React.FC<{ position: [number, number, number]; rotation
 };
 
 /* ---------- Гидротермальный источник: «курильщик», дым, черви ---------- */
-export const HydrothermalVent: React.FC<{ position: [number, number, number]; t: number; height?: number; seed?: number }> = ({ position, t, height = 9, seed = 1 }) => {
+export const HydrothermalVent: React.FC<{ position: [number, number, number]; t: number; height?: number; seed?: number }> = ({ position: P, t, height = 9, seed = 1 }) => {
+  const position: [number, number, number] = [P[0], P[1] + floorH(P[0], P[2]) - 1, P[2]];
   const segs = useMemo(() => { const r = rng(seed); return Array.from({ length: 7 }, (_, i) => ({ y: (i / 7) * height, r: 1.5 - i * 0.16 + r() * 0.3, rot: r() * 3, off: (r() - 0.5) * 0.4 })); }, [height, seed]);
   const worms = useMemo(() => { const r = rng(seed + 9); return Array.from({ length: 40 }, () => ({ a: r() * Math.PI * 2, d: 1.6 + r() * 2.2, h: 0.8 + r() * 1.6, ph: r() * 6 })); }, [seed]);
   return (
@@ -165,14 +166,16 @@ export const HydrothermalVent: React.FC<{ position: [number, number, number]; t:
 };
 
 /* ---------- Валуны ---------- */
-export const Boulders: React.FC<{ center: [number, number, number]; count?: number; spread?: number; seed?: number }> = ({ center, count = 70, spread = 60, seed = 2 }) => {
+export const Boulders: React.FC<{ center: [number, number, number]; count?: number; spread?: number; seed?: number; clear?: number }> = ({ center, count = 70, spread = 60, seed = 2, clear = 13 }) => {
   const geo = useMemo(() => new THREE.DodecahedronGeometry(1, 1), []);
   return (
-    <instancedMesh args={[geo, undefined, count]} position={center} ref={(m) => {
+    <instancedMesh args={[geo, undefined, count]} position={[center[0], center[1] - 0.5, center[2]]} ref={(m) => {
       if (!m) return; const r = rng(seed); const o = new THREE.Object3D();
       for (let i = 0; i < count; i++) {
         const s = 0.4 + Math.pow(r(), 3) * 3.5;
-        o.position.set((r() - 0.5) * spread, s * 0.3, (r() - 0.5) * spread); o.rotation.set(r() * 3, r() * 3, r() * 3); o.scale.set(s, s * (0.5 + r() * 0.5), s * (0.7 + r() * 0.5));
+        let x = (r() - 0.5) * spread, z = (r() - 0.5) * spread;
+        if (Math.hypot(x + center[0], z + center[2]) < clear) { x += Math.sign(x || 1) * clear; z += Math.sign(z || 1) * clear * 0.5; }
+        o.position.set(x, floorH(x + center[0], z + center[2]) + s * 0.25, z); o.rotation.set(r() * 3, r() * 3, r() * 3); o.scale.set(s, s * (0.5 + r() * 0.5), s * (0.7 + r() * 0.5));
         o.updateMatrix(); m.setMatrixAt(i, o.matrix);
       }
       m.instanceMatrix.needsUpdate = true;

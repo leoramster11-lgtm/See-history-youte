@@ -1,0 +1,938 @@
+{
+ "title": "The Last Dive",
+ "voice": "bm_george:0.65+am_onyx:0.2+am_michael:0.15",
+ "speed": 0.88,
+ "pitch": 0.96,
+ "breath": true,
+ "lines": [
+  {
+   "text": "At nine thousand meters... the window cracked.",
+   "kind": "cockpit",
+   "p": {
+    "crack": 1
+   },
+   "sfx": "impact",
+   "speed": 0.86,
+   "pause": 0.5
+  },
+  {
+   "text": "The sound shook the entire vessel.",
+   "kind": "trieste",
+   "p": {
+    "v": "shake"
+   },
+   "sfx": "creak",
+   "pause": 0.7
+  },
+  {
+   "text": "Two men were sealed inside a steel ball smaller than a car.",
+   "kind": "trieste",
+   "p": {
+    "v": "gondola"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Above them... nine kilometers of black water.",
+   "kind": "trieste",
+   "p": {
+    "v": "lookup"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And they kept going down.",
+   "kind": "trieste",
+   "p": {
+    "v": "drop"
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "",
+   "kind": "title",
+   "p": {
+    "text": "THE LAST DIVE",
+    "sub": "MARIANA TRENCH · 10,935 m"
+   },
+   "sfx": "impact",
+   "hold": 4.5,
+   "pause": 0.7
+  },
+  {
+   "text": "More people have been to space... than to the bottom of the ocean.",
+   "kind": "info_space",
+   "pause": 0.7
+  },
+  {
+   "text": "Only a few dozen humans have ever seen it with their own eyes.",
+   "kind": "info_space",
+   "p": {
+    "v": 2
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "In 1960, two men made it there for the very first time.",
+   "kind": "archive",
+   "pause": 0.7
+  },
+  {
+   "text": "They stayed for just twenty minutes.",
+   "kind": "cockpit",
+   "p": {
+    "clock": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And then... for fifty-two years... no one went back.",
+   "kind": "info_timeline",
+   "pause": 0.4
+  },
+  {
+   "text": "Why?",
+   "kind": "eyes",
+   "speed": 0.8,
+   "pause": 1.6,
+   "sfx": "riser"
+  },
+  {
+   "text": "To understand that... we have to go down with them.",
+   "kind": "dive",
+   "pause": 0.7
+  },
+  {
+   "text": "A broken window. A lost robot. Secret recordings from the deep.",
+   "kind": "montage",
+   "p": {
+    "set": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And one discovery that nobody expected.",
+   "kind": "montage",
+   "p": {
+    "set": 2
+   },
+   "pause": 0.8
+  },
+  {
+   "text": "January twenty-third, 1960. The Pacific Ocean, about two hundred miles from Guam.",
+   "kind": "info_map",
+   "pause": 0.7
+  },
+  {
+   "text": "The sea is rough. Waves crash over a very strange machine.",
+   "kind": "surface",
+   "p": {
+    "storm": 1
+   },
+   "sfx": "waves",
+   "pause": 0.7
+  },
+  {
+   "text": "It's called the Trieste.",
+   "kind": "surface",
+   "p": {
+    "storm": 1,
+    "v": "close"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "A giant float, filled with gasoline... and beneath it, a tiny steel sphere.",
+   "kind": "info_blueprint",
+   "pause": 0.7
+  },
+  {
+   "text": "Inside are Jacques Piccard and Don Walsh.",
+   "kind": "cockpit",
+   "pause": 0.7
+  },
+  {
+   "text": "The Trieste was designed by Jacques' father, Auguste Piccard. The same man who once flew a balloon higher into the sky than anyone before him.",
+   "kind": "info_balloon",
+   "pause": 0.7
+  },
+  {
+   "text": "The father went up to the edge of space. The son would go down to the bottom of the world.",
+   "kind": "info_balloon",
+   "p": {
+    "v": 2
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "At eight twenty-three in the morning, they begin to sink.",
+   "kind": "dive",
+   "p": {
+    "trieste": 1
+   },
+   "sfx": "splash",
+   "pause": 0.7
+  },
+  {
+   "text": "The cabin was freezing. They ate chocolate bars to stay warm.",
+   "kind": "cockpit",
+   "p": {
+    "cold": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Water leaked through the seals as the pressure began to rise.",
+   "kind": "cockpit",
+   "p": {
+    "drip": 1
+   },
+   "sfx": "bubbles",
+   "pause": 0.7
+  },
+  {
+   "text": "Two hundred meters. The last of the sunlight disappears.",
+   "kind": "zone",
+   "p": {
+    "depth": 200
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "One thousand meters. Total darkness.",
+   "kind": "zone",
+   "p": {
+    "depth": 1000
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Outside the window, the only light now comes from living things.",
+   "kind": "zone",
+   "p": {
+    "depth": 1500,
+    "life": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Glowing jellyfish. Fish with teeth like needles. And things no one had ever named.",
+   "kind": "creatures",
+   "pause": 0.7
+  },
+  {
+   "text": "Two thousand meters. Here live animals that have never seen the sun.",
+   "kind": "zone",
+   "p": {
+    "depth": 2000,
+    "life": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Some hunt with lights on their heads. Some can swallow prey bigger than themselves.",
+   "kind": "angler",
+   "pause": 0.7
+  },
+  {
+   "text": "Three thousand eight hundred meters. This is where the Titanic rests.",
+   "kind": "info_depth",
+   "p": {
+    "mark": 3800
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Four thousand meters. The pressure is four hundred times what you feel right now.",
+   "kind": "info_pressure",
+   "pause": 0.7
+  },
+  {
+   "text": "Every square inch of the hull is holding back tons of water.",
+   "kind": "trieste",
+   "p": {
+    "v": "rivets"
+   },
+   "sfx": "creak",
+   "pause": 0.7
+  },
+  {
+   "text": "If the Trieste had a single weak spot... it would be crushed in an instant.",
+   "kind": "info_pressure",
+   "p": {
+    "v": 2
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "They wouldn't even feel it.",
+   "kind": "trieste",
+   "p": {
+    "v": "dark"
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "Nine thousand meters.",
+   "kind": "trieste",
+   "p": {
+    "v": "hud"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And then... a violent crack.",
+   "kind": "cockpit",
+   "p": {
+    "crack": 1
+   },
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "The cabin shook. The two men froze.",
+   "kind": "trieste",
+   "p": {
+    "v": "shake"
+   },
+   "sfx": "creak",
+   "pause": 0.7
+  },
+  {
+   "text": "An outer window had split under the pressure.",
+   "kind": "info_crack",
+   "pause": 0.7
+  },
+  {
+   "text": "Turning back would take hours. Going on... could kill them.",
+   "kind": "cockpit",
+   "p": {
+    "crack": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "They chose to keep going.",
+   "kind": "trieste",
+   "p": {
+    "v": "drop"
+   },
+   "pause": 1.6
+  },
+  {
+   "text": "Nearly five hours after leaving the surface... the Trieste touched the bottom.",
+   "kind": "landing",
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "Ten thousand, nine hundred and sixteen meters.",
+   "kind": "info_depth",
+   "p": {
+    "everest": 0
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Almost as deep as passenger jets fly high.",
+   "kind": "info_depth",
+   "p": {
+    "jet": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "The deepest point on our planet. If you dropped Mount Everest in here, its peak would still be two kilometers underwater.",
+   "kind": "info_depth",
+   "p": {
+    "everest": 1
+   },
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "A cloud of silt rose up... and slowly settled.",
+   "kind": "landing",
+   "p": {
+    "v": "silt"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "They tried to take photographs. But the silt made it impossible.",
+   "kind": "landing",
+   "p": {
+    "v": "silt2"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Outside, the water was just above freezing. Total silence.",
+   "kind": "seafloor",
+   "p": {
+    "silent": 1
+   },
+   "pause": 0.9
+  },
+  {
+   "text": "And in the beam of their single light... Piccard said he saw something.",
+   "kind": "cockpit",
+   "p": {
+    "fish": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "A fish. Flat, like a sole.",
+   "kind": "cockpit",
+   "p": {
+    "fish": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "At a depth where scientists believed nothing could survive.",
+   "kind": "seafloor",
+   "pause": 0.7
+  },
+  {
+   "text": "To this day... experts still argue about what he really saw.",
+   "kind": "sonar",
+   "pause": 0.5
+  },
+  {
+   "text": "Twenty minutes later, they began the long climb back up.",
+   "kind": "trieste",
+   "p": {
+    "v": "rise"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "The ascent took more than three hours.",
+   "kind": "zone",
+   "p": {
+    "depth": 3000,
+    "rise": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "They came home as heroes.",
+   "kind": "surface",
+   "p": {
+    "storm": 0,
+    "v": "hero"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Navy jets flew over the ship to salute them.",
+   "kind": "surface",
+   "p": {
+    "v": "jets"
+   },
+   "sfx": "whoosh",
+   "pause": 0.7
+  },
+  {
+   "text": "And then... the program was shut down.",
+   "kind": "info_closed",
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "The Trieste never returned to the deepest place on Earth.",
+   "kind": "archive",
+   "p": {
+    "v": "empty"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "For half a century, the bottom of the world was left alone.",
+   "kind": "seafloor",
+   "p": {
+    "empty": 1
+   },
+   "pause": 1.6
+  },
+  {
+   "text": "Fishermen in the Mariana Islands told stories about the deep.",
+   "kind": "surface",
+   "p": {
+    "night": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Lights moving under the water at night.",
+   "kind": "surface",
+   "p": {
+    "night": 1,
+    "glow": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Nets torn apart by something enormous.",
+   "kind": "tentacles",
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "One sailor described a shape beneath his boat... longer than the boat itself.",
+   "kind": "surface",
+   "p": {
+    "night": 1,
+    "shadow": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Of course... these are just stories.",
+   "kind": "seafloor",
+   "p": {
+    "eyes": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "But the ocean keeps its secrets very well.",
+   "kind": "eye",
+   "pause": 0.6
+  },
+  {
+   "text": "Still, some people didn't give up.",
+   "kind": "info_timeline",
+   "p": {
+    "v": 1995
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "In 1995, Japan sent a robot named Kaiko.",
+   "kind": "kaiko",
+   "pause": 0.7
+  },
+  {
+   "text": "It was connected to its ship by a cable more than ten kilometers long.",
+   "kind": "kaiko",
+   "p": {
+    "v": "cable"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "It reached the bottom... and filmed living creatures in the dark.",
+   "kind": "kaiko",
+   "p": {
+    "v": "bottom"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Shrimp-like creatures. Sea cucumbers. Worms. Life, thriving under crushing pressure.",
+   "kind": "creatures",
+   "p": {
+    "v": "floor"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "It proved that the deepest place on Earth is not empty.",
+   "kind": "creatures",
+   "p": {
+    "v": "floor"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Kaiko went back again and again.",
+   "kind": "kaiko",
+   "p": {
+    "v": "descend"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Until May 2003.",
+   "kind": "surface",
+   "p": {
+    "storm": 2
+   },
+   "pause": 0.3
+  },
+  {
+   "text": "A typhoon hit the support ship.",
+   "kind": "surface",
+   "p": {
+    "storm": 2,
+    "v": "ship"
+   },
+   "sfx": "waves",
+   "pause": 0.7
+  },
+  {
+   "text": "The cable holding the robot snapped.",
+   "kind": "kaiko",
+   "p": {
+    "v": "snap"
+   },
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "Kaiko sank into the darkness... and was never seen again.",
+   "kind": "kaiko",
+   "p": {
+    "v": "lost"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Officially, it was lost in the storm.",
+   "kind": "monitor",
+   "pause": 0.7
+  },
+  {
+   "text": "But nobody knows exactly where it came to rest.",
+   "kind": "seafloor",
+   "p": {
+    "eyes": 1
+   },
+   "pause": 0.6
+  },
+  {
+   "text": "And there is something most people don't know.",
+   "kind": "eyes",
+   "pause": 0.7
+  },
+  {
+   "text": "During the Cold War, the US Navy built a secret network of underwater microphones.",
+   "kind": "hydrophone",
+   "pause": 0.7
+  },
+  {
+   "text": "They listened to the ocean for decades, searching for enemy submarines.",
+   "kind": "info_sosus",
+   "pause": 0.7
+  },
+  {
+   "text": "Because in the ocean, sound travels farther than light. In some layers, it can cross an entire ocean.",
+   "kind": "info_sound",
+   "pause": 0.7
+  },
+  {
+   "text": "But they heard much more than that.",
+   "kind": "hydrophone",
+   "p": {
+    "waves": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Sounds that rose out of the deep... that no one could identify.",
+   "kind": "spectro",
+   "pause": 0.7
+  },
+  {
+   "text": "One of them was so loud, it was picked up by sensors almost five thousand kilometers apart.",
+   "kind": "info_sosus",
+   "p": {
+    "bloop": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Scientists called it... the Bloop.",
+   "kind": "spectro",
+   "p": {
+    "bloop": 1
+   },
+   "pause": 0.4
+  },
+  {
+   "text": "And in 2014, a strange metallic call came from the Mariana Trench itself.",
+   "kind": "spectro",
+   "p": {
+    "twang": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Some of these sounds were later explained.",
+   "kind": "hydrophone",
+   "pause": 0.7
+  },
+  {
+   "text": "Others... still haven't been.",
+   "kind": "eye",
+   "pause": 1.6,
+   "sfx": "riser"
+  },
+  {
+   "text": "Even our machines don't always come back.",
+   "kind": "nereus",
+   "pause": 0.7
+  },
+  {
+   "text": "In 2014, a robot called Nereus, which had already reached the Challenger Deep, dove into another Pacific trench.",
+   "kind": "nereus",
+   "p": {
+    "v": "descend"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "It was worth eight million dollars.",
+   "kind": "nereus",
+   "p": {
+    "v": "close"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Nearly ten kilometers down...",
+   "kind": "nereus",
+   "p": {
+    "v": "close"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "...it imploded.",
+   "kind": "nereus",
+   "p": {
+    "v": "implode"
+   },
+   "sfx": "impact",
+   "pause": 0.7
+  },
+  {
+   "text": "Crushed in a fraction of a second.",
+   "kind": "nereus",
+   "p": {
+    "v": "debris"
+   },
+   "pause": 0.5
+  },
+  {
+   "text": "At that depth, the water presses with the weight of an elephant on every square inch.",
+   "kind": "info_pressure",
+   "p": {
+    "v": 3
+   },
+   "pause": 0.8
+  },
+  {
+   "text": "Every trip to the bottom is like launching a rocket.",
+   "kind": "info_rocket",
+   "pause": 0.7
+  },
+  {
+   "text": "Except it's darker. It's colder. And no one can come to save you.",
+   "kind": "trieste",
+   "p": {
+    "v": "dark"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "So maybe the real reason we stopped going was simple.",
+   "kind": "seafloor",
+   "p": {
+    "eyes": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Maybe the ocean was telling us to stay away.",
+   "kind": "eye",
+   "pause": 1.6,
+   "sfx": "impact"
+  },
+  {
+   "text": "But the truth is... we stopped because of money.",
+   "kind": "info_budget",
+   "pause": 0.7
+  },
+  {
+   "text": "Every year, space exploration gets many times more funding than ocean exploration.",
+   "kind": "info_budget",
+   "p": {
+    "v": 2
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "We have better maps of Mars than of our own ocean floor.",
+   "kind": "info_mars",
+   "pause": 0.7
+  },
+  {
+   "text": "Then, in 2012, a filmmaker decided to go down alone.",
+   "kind": "challenger",
+   "pause": 0.7
+  },
+  {
+   "text": "James Cameron built his own submarine, and dove all the way to the bottom.",
+   "kind": "challenger",
+   "p": {
+    "v": "descend"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "His sub, the Deepsea Challenger, was built to fall vertically, like a torpedo dropping into the dark.",
+   "kind": "challenger",
+   "p": {
+    "v": "side"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "On the way down, his thrusters began to fail. Then his sonar.",
+   "kind": "challenger",
+   "p": {
+    "v": "fail"
+   },
+   "sfx": "creak",
+   "pause": 0.7
+  },
+  {
+   "text": "It took him over two hours just to reach the floor.",
+   "kind": "challenger",
+   "p": {
+    "v": "hud"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "He described a desolate, alien world. Like landing on the Moon. Except the Moon is easier to reach.",
+   "kind": "challenger",
+   "p": {
+    "v": "floor"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And in 2019, explorer Victor Vescovo reached the deepest point again.",
+   "kind": "limiting",
+   "pause": 0.7
+  },
+  {
+   "text": "That same year, he became the first person to reach the deepest point of all five oceans.",
+   "kind": "info_fivedeeps",
+   "pause": 0.7
+  },
+  {
+   "text": "He was looking for new life. And he found new species never seen before.",
+   "kind": "creatures",
+   "p": {
+    "v": "floor"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "But he also found something else.",
+   "kind": "limiting",
+   "p": {
+    "v": "search"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Lying on the seabed, at the bottom of the world...",
+   "kind": "limiting",
+   "p": {
+    "v": "reveal"
+   },
+   "pause": 0.4,
+   "sfx": "riser"
+  },
+  {
+   "text": "...was a plastic bag.",
+   "kind": "bag",
+   "sfx": "impact",
+   "pause": 0.6
+  },
+  {
+   "text": "We weren't the first to arrive.",
+   "kind": "bag",
+   "p": {
+    "v": 2
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Our trash was.",
+   "kind": "bag",
+   "p": {
+    "v": 3
+   },
+   "pause": 1.6
+  },
+  {
+   "text": "Today, only about a quarter of the seafloor has been mapped in detail.",
+   "kind": "info_map25",
+   "pause": 0.7
+  },
+  {
+   "text": "Every year, scientists describe hundreds of new species from the ocean.",
+   "kind": "creatures",
+   "pause": 0.7
+  },
+  {
+   "text": "The rest is still a mystery.",
+   "kind": "seafloor",
+   "p": {
+    "eyes": 1
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "Giant squid were called a myth... until one was photographed alive for the first time in 2004.",
+   "kind": "squid",
+   "pause": 0.7
+  },
+  {
+   "text": "So what else are we still calling a myth?",
+   "kind": "tentacles",
+   "pause": 0.5
+  },
+  {
+   "text": "Deeper than Everest. Darker than night. Older than anything we know.",
+   "kind": "trieste",
+   "p": {
+    "v": "lookup"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "And somewhere in the dark... something is still moving.",
+   "kind": "eye",
+   "pause": 0.6,
+   "sfx": "impact"
+  },
+  {
+   "text": "If you want to know what else is down there... the next dive starts now.",
+   "kind": "trieste",
+   "p": {
+    "v": "drop"
+   },
+   "pause": 0.7
+  },
+  {
+   "text": "",
+   "kind": "title",
+   "p": {
+    "text": "MARIANA TRENCH",
+    "sub": "10,935 m DEEP"
+   },
+   "sfx": "impact",
+   "hold": 4.5,
+   "pause": 0.7
+  }
+ ]
+}
