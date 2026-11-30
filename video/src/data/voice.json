@@ -1,0 +1,70 @@
+{
+ "A": [
+  {
+   "text": "From up here... the ocean looks peaceful.",
+   "start": 0.5,
+   "dur": 2.816,
+   "file": "voice_A0.wav"
+  },
+  {
+   "text": "But beneath these waves lies a place deeper than Mount Everest is tall.",
+   "start": 3.9,
+   "dur": 5.312,
+   "file": "voice_A1.wav"
+  }
+ ],
+ "B": [
+  {
+   "text": "Eleven kilometers down.",
+   "start": 0.4,
+   "dur": 2.325,
+   "file": "voice_B0.wav"
+  },
+  {
+   "text": "The pressure here would crush a submarine like a soda can.",
+   "start": 2.9,
+   "dur": 4.139,
+   "file": "voice_B1.wav"
+  },
+  {
+   "text": "And yet... something is moving.",
+   "start": 7.3,
+   "dur": 2.197,
+   "file": "voice_B2.wav"
+  }
+ ],
+ "C": [
+  {
+   "text": "Take Mount Everest... and drop it into the Mariana Trench.",
+   "start": 0.4,
+   "dur": 4.309,
+   "file": "voice_C0.wav"
+  },
+  {
+   "text": "Its peak would still be two kilometers underwater.",
+   "start": 5.4,
+   "dur": 3.669,
+   "file": "voice_C1.wav"
+  }
+ ],
+ "D": [
+  {
+   "text": "In 1960, two men reached the bottom.",
+   "start": 0.3,
+   "dur": 3.712,
+   "file": "voice_D0.wav"
+  },
+  {
+   "text": "Officially... they saw nothing.",
+   "start": 4.2,
+   "dur": 1.963,
+   "file": "voice_D1.wav"
+  },
+  {
+   "text": "But the sonar recorded something... forty meters long.",
+   "start": 6.3,
+   "dur": 3.392,
+   "file": "voice_D2.wav"
+  }
+ ]
+}

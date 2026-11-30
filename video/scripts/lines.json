@@ -1,0 +1,57 @@
+{
+ "voice": "bm_george",
+ "speed": 0.9,
+ "clips": {
+  "A": [
+   {
+    "start": 0.5,
+    "text": "From up here... the ocean looks peaceful."
+   },
+   {
+    "start": 3.9,
+    "text": "But beneath these waves lies a place deeper than Mount Everest is tall."
+   }
+  ],
+  "B": [
+   {
+    "start": 0.4,
+    "text": "Eleven kilometers down."
+   },
+   {
+    "start": 2.9,
+    "text": "The pressure here would crush a submarine like a soda can."
+   },
+   {
+    "start": 7.3,
+    "text": "And yet... something is moving."
+   }
+  ],
+  "C": [
+   {
+    "start": 0.4,
+    "text": "Take Mount Everest... and drop it into the Mariana Trench."
+   },
+   {
+    "start": 5.4,
+    "text": "Its peak would still be two kilometers underwater."
+   }
+  ],
+  "D": [
+   {
+    "start": 0.3,
+    "text": "In 1960, two men reached the bottom.",
+    "speed": 0.95
+   },
+   {
+    "start": 4.2,
+    "text": "Officially... they saw nothing.",
+    "speed": 0.95
+   },
+   {
+    "start": 6.3,
+    "text": "But the sonar recorded something... forty meters long.",
+    "speed": 0.97
+   }
+  ]
+ }
+}
