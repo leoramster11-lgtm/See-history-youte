@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "skills": {
+    "broll": {
+      "source": "melvynx/video-agent-skills",
+      "commit": "a14ea2d00d86cf18e1e4727f4206d6454545a625",
+      "sourceType": "github",
+      "skillPath": "skills/broll/SKILL.md",
+      "computedHash": "74f5f918c03d9eb7e42748390b7b3e302f2ae5bbdac67d753861a0d595fcf363"
+    },
+    "documentary-montage-production": {
+      "source": "calesthio/generative-media-skills",
+      "commit": "8c85352d5d75d4dcbe58480bd138e37b9742bab1",
+      "sourceType": "github",
+      "skillPath": "skills/production/content-formats/documentary-montage-production/SKILL.md",
+      "computedHash": "9f43476371fc406dd450389e8cfe7687b916cfbc80c7a8e91ddc17769b9d0b06"
+    },
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "computedHash": "269ff3a2eef0fcbb17e01ee5dbf1488438156e60091703f65932185fca239728"
+    },
+    "text-to-speech": {
+      "source": "elevenlabs/skills",
+      "commit": "f828f8ee766036225b64c618fac1202337f5b486",
+      "sourceType": "github",
+      "skillPath": "text-to-speech/SKILL.md",
+      "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e"
+    },
+    "viral-video-hooks-retention": {
+      "source": "josiahsiegel/claude-plugin-marketplace",
+      "commit": "5a1b1123b9e50aa9a66a61005ca6fe012cc7442d",
+      "sourceType": "github",
+      "skillPath": "plugins/viral-video-master/skills/viral-video-hooks-retention/SKILL.md",
+      "computedHash": "7cace7afaf8824201938d4594ac9589f557c37de2686b11a19e253ff686841e9"
+    },
+    "youtube-scriptwriting": {
+      "source": "cdeistopened/skill-stack",
+      "commit": "d607d66198b250b12c8e05c6d265ddb73d871aa5",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/youtube-scriptwriting/SKILL.md",
+      "computedHash": "e5097d45811b21ac8ba672ef3d8d99d6f6ae5e1d59e45d2c9ad5941a5426f0c2"
+    },
+    "yt-retention": {
+      "source": "jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "sourceType": "github",
+      "skillPath": "skills/yt-retention/SKILL.md",
+      "computedHash": "86753b8ad02e72c47d35cc0d67de767d8359aa21b1a64051f9751ad2548335f5"
+    }
+  }
+}
