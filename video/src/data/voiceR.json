@@ -1,0 +1,20 @@
+{
+ "R": [
+  {
+   "text": "This is what AI motion usually looks like.",
+   "start": 4.0,
+   "fileStart": 3.58,
+   "speechDur": 2.674,
+   "dur": 2.674,
+   "file": "voice_R0.wav"
+  },
+  {
+   "text": "And this is the same AI... with the skill.",
+   "start": 6.85,
+   "fileStart": 6.43,
+   "speechDur": 2.575,
+   "dur": 2.575,
+   "file": "voice_R1.wav"
+  }
+ ]
+}

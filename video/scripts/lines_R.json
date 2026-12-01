@@ -1,0 +1,5 @@
+{"voice":"bm_george:0.65+am_onyx:0.2+am_michael:0.15","speed":1.0,"pitch":0.97,"breath":true,
+ "clips":{"R":[
+  {"start":4.0,"text":"This is what AI motion usually looks like.","speed":1.25},
+  {"start":6.85,"text":"And this is the same AI... with the skill.","speed":1.18}
+ ]}}
