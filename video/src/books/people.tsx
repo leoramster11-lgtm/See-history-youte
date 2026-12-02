@@ -14,7 +14,7 @@ const surface = (m: Map<string, string>): Vox[] => {
 };
 
 /* ---------- Параметрическая голова: стрижка, очки, усы ---------- */
-export type HeadOpts = { hair: string[]; style: "neat" | "slick" | "spiky"; skin?: string; glasses?: boolean; mustache?: string; brows?: string };
+export type HeadOpts = { hair: string[]; style: "neat" | "slick" | "spiky" | "pigtails" | "bald"; skin?: string; glasses?: boolean; mustache?: string; brows?: string; noFace?: boolean };
 export const makeHeadP = (o: HeadOpts): Vox[] => {
   const m = new Map<string, string>();
   const set = (x: number, y: number, z: number, c: string) => m.set(`${x},${y},${z}`, c);
@@ -26,17 +26,22 @@ export const makeHeadP = (o: HeadOpts): Vox[] => {
     let hair = false;
     if (o.style === "neat") hair = y >= 11 || (z <= -2 && y >= 3) || (Math.abs(x) === 6 && y >= 6 && z <= 2) || (z === 6 && y >= 10 && x <= 3);
     if (o.style === "slick") hair = (y >= 11 && !(z === 6 && x > 4)) || (z <= -2 && y >= 4) || (Math.abs(x) === 6 && y >= 7 && z <= 1) || (z === 6 && y === 10 && x <= 0);
+    if (o.style === "pigtails") hair = y >= 11 || (z <= -2 && y >= 2) || (Math.abs(x) === 6 && y >= 3 && z <= 3) || (z === 6 && y >= 9);
+    if (o.style === "bald") hair = (z <= -3 && y >= 3 && y <= 8) || (Math.abs(x) === 6 && y >= 4 && y <= 8 && z <= 1);
     if (o.style === "spiky") hair = y >= 11 || (z <= -2 && y >= 3) || (Math.abs(x) === 6 && y >= 6 && z <= 3) || (z === 6 && y >= 9 && (x + 20) % 2 === 0) || (z === 6 && y >= 10);
     if (hair) set(x, y, z, hc(x, y, z));
   }
   if (o.style === "spiky") for (let x = -5; x <= 5; x += 2) for (let z = -4; z <= 4; z += 3) if (hash3(x, z, 9) > 0.35) set(x, 13, z, hc(x, 13, z));
+  if (o.style === "pigtails") for (const sx of [-1, 1]) for (let y = 3; y <= 9; y++) for (let dx = 0; dx <= 1; dx++) for (let z = -2; z <= -1; z++) set(sx * (7 + dx), y - (y < 6 ? 0 : 0), z, hc(sx, y, z));
   if (o.style === "slick") for (let x = -5; x <= 4; x++) set(x, 12, 5 - Math.max(0, x), hc(x, 12, 0));
   const face = (x: number, y: number, c: string, z = 5) => set(x, y, z, c);
-  [[-3, 5], [-3, 6], [2, 5], [2, 6]].forEach(([x, y]) => face(x, y, "#17100e"));
-  const br = o.brows ?? o.hair[0];
-  [[-4, 8], [-3, 8], [-2, 8], [1, 8], [2, 8], [3, 8]].forEach(([x, y]) => face(x, y, br));
+  if (!o.noFace) {
+    [[-3, 5], [-3, 6], [2, 5], [2, 6]].forEach(([x, y]) => face(x, y, "#17100e"));
+    const br = o.brows ?? o.hair[0];
+    [[-4, 8], [-3, 8], [-2, 8], [1, 8], [2, 8], [3, 8]].forEach(([x, y]) => face(x, y, br));
+    face(-1, 2, "#7a3530"); face(0, 2, "#7a3530");
+  }
   [[-5, 4], [-4, 4], [3, 4], [4, 4]].forEach(([x, y]) => face(x, y, "#e9a08f"));
-  face(-1, 2, "#7a3530"); face(0, 2, "#7a3530");
   if (o.mustache) for (let x = -2; x <= 1; x++) set(x, 3, 6, o.mustache);
   if (o.glasses) {
     const f = "#141414";

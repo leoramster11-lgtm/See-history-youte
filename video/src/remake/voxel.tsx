@@ -66,7 +66,7 @@ const surface = (m: Map<string, string>): Vox[] => {
 };
 
 /* ---------- Голова: кожа, кудрявые волосы, лицо, кепка-«детектив» ---------- */
-export const makeHead = (): Vox[] => {
+export const makeHead = (withFace = true): Vox[] => {
   const m = new Map<string, string>();
   const set = (x: number, y: number, z: number, c: string) => m.set(`${x},${y},${z}`, c);
   const skin = "#f1c6a3", hair = ["#4b342a", "#5d4234", "#3d2b23", "#6a4c3b"];
@@ -90,7 +90,7 @@ export const makeHead = (): Vox[] => {
     if (hash3(x + 3, y + 7, z + 1) > 0.72 && (y >= 9 || z < 0 || Math.abs(x) === 7)) set(x, y, z, hair[Math.floor(hash3(x, z, y) * 4)]);
   }
   // лицо (передний слой кожи z=5)
-  const face = (x: number, y: number, c: string) => set(x, y, 5, c);
+  const face = (x: number, y: number, c: string) => { if (withFace || c === "#f09a8f") set(x, y, 5, c); };
   [[-3, 5], [-3, 6], [2, 5], [2, 6]].forEach(([x, y]) => face(x, y, "#17100e"));
   face(-4, 6, "#17100e"); face(3, 6, "#17100e");
   [[-5, 4], [-4, 4], [3, 4], [4, 4]].forEach(([x, y]) => face(x, y, "#f09a8f"));

@@ -35,11 +35,13 @@ sr_out = 48000
 
 # «Живая» цепочка: ниже тон без изменения скорости, тепло, разборчивость, лёгкая сатурация,
 # компрессия, маленькая комната, лимитер.
-FX = (f"aresample=48000,asetrate={int(48000 * pitch)},aresample=48000,atempo={1 / pitch:.5f},"
+def fx_for(pitch):
+  return (f"aresample=48000,asetrate={int(48000 * pitch)},aresample=48000,atempo={1 / pitch:.5f},"
       "highpass=f=65,lowshelf=f=140:g=4,equalizer=f=320:t=q:w=1.4:g=-2,equalizer=f=2800:t=q:w=1.0:g=2.5,"
       "equalizer=f=7000:t=q:w=1.5:g=-2.5,"
       "acompressor=threshold=-22dB:ratio=3.5:attack=6:release=140:makeup=4,"
       "aecho=0.9:0.55:23|41|67:0.10|0.07|0.04,alimiter=limit=0.92")
+FX = fx_for(pitch)
 
 
 def breath(path: str):
@@ -55,13 +57,16 @@ result = {}
 for clip, items in cfg["clips"].items():
     result[clip] = []
     for i, it in enumerate(items):
-        samples, sr = k.create(it["text"], voice=style, speed=it.get("speed", cfg["speed"]), lang=lang,
+        # реплики персонажей: свой голос и тон на строку ("voice", "pitch")
+        st_i, main_i = voice_style(it["voice"]) if "voice" in it else (style, main)
+        lang_i = "en-gb" if main_i.startswith("b") else "en-us"
+        samples, sr = k.create(it["text"], voice=st_i, speed=it.get("speed", cfg["speed"]), lang=lang_i,
                                sentence_pause=0.42, clause_pause=0.16)
         raw = os.path.join(out_dir, f"_raw_{clip}{i}.wav")
         sf.write(raw, samples, sr)
         name = f"voice_{clip}{i}.wav"
         voiced = os.path.join(out_dir, f"_fx_{clip}{i}.wav")
-        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", raw, "-af", FX, "-ac", "2", voiced], check=True)
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", raw, "-af", fx_for(float(it["pitch"])) if "pitch" in it else FX, "-ac", "2", voiced], check=True)
         if cfg.get("breath", False) and it.get("breath", True):
             b = os.path.join(out_dir, f"_br_{clip}{i}.wav"); breath(b)
             subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", b, "-i", voiced, "-filter_complex",

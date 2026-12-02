@@ -1,0 +1,158 @@
+{
+ "voice": "bm_george:0.65+am_onyx:0.2+am_michael:0.15",
+ "speed": 1.12,
+ "pitch": 0.97,
+ "breath": true,
+ "clips": {
+  "RS": [
+   {
+    "start": 0.25,
+    "text": "A millionaire made two nine-year-olds work for free.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 3.59,
+    "text": "On purpose.",
+    "role": "n",
+    "speed": 1.0
+   },
+   {
+    "start": 5.02,
+    "text": "Every Saturday, they dusted cans in his store. Ten cents an hour.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 9.26,
+    "text": "After three weeks, Robert snapped. He stormed in to quit.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 12.97,
+    "text": "Rich Dad made him wait.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 15.74,
+    "text": "One... full... hour.",
+    "role": "n",
+    "speed": 1.0
+   },
+   {
+    "start": 17.87,
+    "text": "You're greedy! You're cheating us!",
+    "role": "r",
+    "voice": "am_puck:0.6+af_sky:0.4",
+    "pitch": 1.16,
+    "speed": 1.12
+   },
+   {
+    "start": 19.58,
+    "text": "Rich Dad just smiled.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 21.41,
+    "text": "Good. Most people never get angry. They just stay stuck... forever.",
+    "role": "d",
+    "voice": "am_onyx:0.6+am_adam:0.4",
+    "pitch": 0.93,
+    "speed": 0.98
+   },
+   {
+    "start": 25.93,
+    "text": "Then he made it worse.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 27.63,
+    "text": "From now on, you work for nothing.",
+    "role": "d",
+    "voice": "am_onyx:0.6+am_adam:0.4",
+    "pitch": 0.93,
+    "speed": 0.98
+   },
+   {
+    "start": 30.45,
+    "text": "Then came the test.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 32.13,
+    "text": "Twenty-five cents an hour? A dollar? Two dollars?",
+    "role": "d",
+    "voice": "am_onyx:0.6+am_adam:0.4",
+    "pitch": 0.93,
+    "speed": 0.98
+   },
+   {
+    "start": 36.07,
+    "text": "Five dollars an hour.",
+    "role": "d",
+    "voice": "am_onyx:0.6+am_adam:0.4",
+    "pitch": 0.93,
+    "speed": 0.98
+   },
+   {
+    "start": 38.48,
+    "text": "In 1956, that was a fortune. And the boys said... no.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 43.52,
+    "text": "Because they said no, they saw what everyone else missed.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 47.03,
+    "text": "The manager was tearing covers off comic books... and throwing them away.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 51.63,
+    "text": "Two nine-year-olds turned that trash into a business.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 54.75,
+    "text": "A comic library in Mike's basement. Ten cents for two hours.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 58.62,
+    "text": "His sister ran it. The boys didn't work a single minute.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 62.08,
+    "text": "Nine dollars fifty a week. Thirty times their old pay.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 65.99,
+    "text": "The poor work for money. The rich make money work for them.",
+    "role": "n",
+    "speed": 1.14
+   },
+   {
+    "start": 69.64,
+    "text": "That's why a millionaire made two kids work for free.",
+    "role": "n",
+    "speed": 1.14
+   }
+  ]
+ }
+}
