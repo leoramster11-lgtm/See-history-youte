@@ -38,7 +38,7 @@ const SHOTS: Shot[] = [
   { t0: 3.25, set: { k: "store", s: dust }, a: L(face(RD_HEAD, RDD, 1.5, -0.05), RD_HEAD, 40), b: L(face(RD_HEAD, RDD, 1.2, -0.02), RD_HEAD, 38) },
   { t0: 4.95, set: { k: "store", s: dust }, a: L([-2.6, 1.45, 0.9], [-0.9, 1.1, -2.3], 62), b: L([-2.3, 1.35, 0.5], [-0.9, 1.1, -2.3], 58) },
   { t0: 7.0, set: { k: "store", s: { ...dust, dime: 7.1 } }, a: L([1.25, 1.45, -0.1], [1.93, 1.07, -0.75], 44), b: L([1.35, 1.38, -0.2], [1.93, 1.07, -0.75], 40) },
-  { t0: 9.15, set: { k: "store", s: { kids: "angry", rich: "counter", richMood: "neutral" } }, a: L(face(ROB_S, [0.34, 0.94], 1.9, 0.05), ROB_S, 46), b: L(face(ROB_S, [0.34, 0.94], 1.45, 0.02), ROB_S, 44) },
+  { t0: 9.15, set: { k: "store", s: { kids: "angry", rich: "counter", richMood: "neutral" } }, a: L([-0.35, 1.25, -1.15], ROB_S, 50), b: L([-0.5, 1.2, -1.3], ROB_S, 48) },
   { t0: 10.9, set: { k: "store", s: { kids: "storm" } }, a: L([0, 0, 0], [0, 0, 0], 50), b: L([0, 0, 0], [0, 0, 0], 50),
     dyn: (t) => { const p = robertStormPos(t); return L([p[0] - 0.7, 0.75, p[2] + 1.5], [p[0] + 0.9, 0.95, p[2] - 0.7], 55); } },
   { t0: 12.95, set: { k: "office", s: { robert: "door", richHand: "phone", richLook: [1.5, 1.4, 0.5], minutes: 0 } }, a: L([0.75, 1.2, 2.3], [0, 1.0, -1.2], 50), b: L([0.6, 1.2, 2.0], [0, 1.0, -1.2], 48) },
@@ -48,10 +48,10 @@ const SHOTS: Shot[] = [
   { t0: 19.45, set: { k: "office", s: (t) => ({ robert: "front", robertMood: "angry", sun: 1, minutes: 61, richMood: t > 20.2 ? "smile" : "neutral" }) }, a: L(face(RICH_O, [0, 1], 1.75, -0.06, 0.08), RICH_O, 44), b: L(face(RICH_O, [0, 1], 1.35, -0.04, 0.05), RICH_O, 42) },
   { t0: 21.3, set: { k: "office", s: { robert: "front", robertMood: "shock", sun: 1, minutes: 62, richMood: "smile", richTalk: 1 } }, a: L([0.55, 1.25, 1.45], [0, 1.15, -1.25], 46), b: L([0.45, 1.22, 1.25], [0, 1.15, -1.25], 44) },
   { t0: 23.2, set: { k: "wheels" }, a: L([4.6, 1.9, 4.6], [0, 1.2, -1], 50), b: L([3.7, 1.6, 3.7], [0, 1.2, -1], 48), post: { sat: -0.75, bloom: 0.5 } },
-  { t0: 25.8, set: { k: "office", s: { robert: "front", robertMood: "shock", sun: 1, minutes: 63, richMood: "smirk" } }, a: L(face(ROB_O, [0, -1], 2.9, 0), ROB_O, 24), b: L(face(ROB_O, [0, -1], 1.15, 0), ROB_O, 58) },
-  { t0: 27.5, set: { k: "office", s: { robert: "front", robertMood: "shock", sun: 1, minutes: 64, richMood: "smirk", richTalk: 1, richLean: 0.32, richHand: "point" } }, a: L([-0.4, 0.92, 0.25], [0, 1.3, -1.25], 50), b: L([-0.32, 0.95, 0.05], [0, 1.32, -1.25], 48) },
+  { t0: 25.8, set: { k: "office", s: { robert: "front", robertMood: "shock", sun: 1, minutes: 63, richMood: "smirk" } }, a: L(face(ROB_O, [0.6, -0.8], 2.0, 0), ROB_O, 24), b: L(face(ROB_O, [0.6, -0.8], 0.95, 0), ROB_O, 56) },
+  { t0: 27.5, set: { k: "office", s: { robert: "front", robertMood: "shock", sun: 1, minutes: 64, richMood: "smirk", richTalk: 1, richLean: 0.32, richHand: "point" } }, a: L([0.42, 1.12, 1.05], [0, 1.2, -1.1], 40), b: L([0.36, 1.1, 0.82], [0, 1.22, -1.1], 38) },
   { t0: 30.2, set: { k: "office", s: { robert: "front", robertMood: "neutral", sun: 1, minutes: 65, spin: true } }, a: L([0.05, 2.1, 0.2], [0, 0.8, -0.4], 44), b: L([0.03, 1.75, 0.05], [0, 0.8, -0.35], 42) },
-  { t0: 32.0, set: { k: "office", s: (t) => ({ robert: "front", robertMood: t > 33.5 ? "shock" : "neutral", mike: true, mikeMood: "shock", sun: 1, minutes: 66, richMood: "smirk", richTalk: 1, richHand: "push", money: t > 34.29 ? 3 : t > 33.57 ? 2 : t > 32.37 ? 1 : 0 }) }, a: L([0.55, 1.35, 1.35], [0, 0.9, -0.6], 46), b: L([0.45, 1.3, 1.15], [0, 0.9, -0.6], 44) },
+  { t0: 32.0, set: { k: "office", s: (t) => ({ robert: "front", robertMood: t > 33.5 ? "shock" : "neutral", mike: true, mikeMood: "shock", sun: 1, minutes: 66, richMood: "smirk", richTalk: 1, richHand: "push", money: t > 34.29 ? 3 : t > 33.57 ? 2 : t > 32.37 ? 1 : 0 }) }, a: L([0.95, 1.4, 1.35], [0, 0.95, -0.7], 48), b: L([0.85, 1.35, 1.15], [0, 0.95, -0.7], 46) },
   { t0: 34.85, set: { k: "office", s: { robert: "front", robertMood: "shock", mike: true, mikeMood: "shock", sun: 1, minutes: 66, money: 3 } }, a: L(face(ROB_O, [0, -1], 1.5, -0.05, 0.1), ROB_O, 44), b: L(face(ROB_O, [0, -1], 1.2, -0.03, 0.08), ROB_O, 42) },
   { t0: 35.6, set: { k: "office", s: { robert: "front", robertMood: "shock", mike: true, mikeMood: "shock", sun: 1, minutes: 67, money: 4, richMood: "smirk", richHand: "push" } }, a: L([0, 0, 0], [0, 0, 0], 40), b: L([0, 0, 0], [0, 0, 0], 40),
     dyn: (t) => L(orbit(key(t, [35.6, 41.2], [0.9, -0.4], (x) => x), 1.35, 1.35, desk), [0, 0.85, -0.45], 42) },
@@ -124,7 +124,7 @@ const Captions: React.FC<{ t: number }> = ({ t }) => {
           <span key={i} style={{
             fontFamily: "Brico", fontWeight: 800, fontSize: 86, lineHeight: 1.1, textTransform: "uppercase",
             color: active ? (hot ? "#ff5a4a" : "#ffd54a") : "#ffffff", WebkitTextStroke: "11px #0a0a0a", paintOrder: "stroke fill",
-            transform: `scale(${1 + 0.14 * k}) rotate(${active ? -2 : 0}deg)`, display: "inline-block", textShadow: "0 8px 0 #0a0a0a, 0 14px 24px rgba(0,0,0,0.6)",
+            transform: `scale(${1 + 0.14 * k}) rotate(${active ? -2 : 0}deg)`, display: "inline-block", margin: "0 14px", textShadow: "0 8px 0 #0a0a0a, 0 14px 24px rgba(0,0,0,0.6)",
           }}>{w.w}</span>
         );
       })}

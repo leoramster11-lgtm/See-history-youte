@@ -63,6 +63,13 @@ export const SlabBeam: React.FC<{ p: V3; r: V3; s: V3; color?: string; opacity?:
 };
 
 /* ---------- Пыль в воздухе ---------- */
+let _dot: THREE.Texture | null = null;
+const dotTex = () => {
+  if (_dot) return _dot;
+  const c = document.createElement("canvas"); c.width = c.height = 32; const g = c.getContext("2d")!;
+  const r = g.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, "rgba(255,255,255,1)"); r.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = r; g.fillRect(0, 0, 32, 32); _dot = new THREE.CanvasTexture(c); return _dot;
+};
 export const Dust: React.FC<{ t: number; center: V3; size: V3; n?: number; color?: string; seed?: number }> = ({ t, center, size, n = 260, color = "#fff2cc", seed = 1 }) => {
   const base = useMemo(() => {
     const r = rng(seed); return Array.from({ length: n }, () => [r(), r(), r(), r()]);
@@ -77,7 +84,7 @@ export const Dust: React.FC<{ t: number; center: V3; size: V3; n?: number; color
   geo.setAttribute("position", new THREE.BufferAttribute(arr, 3));
   return (
     <points geometry={geo} renderOrder={11}>
-      <pointsMaterial size={0.012} color={color} transparent opacity={0.85} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} />
+      <pointsMaterial size={0.007} map={dotTex()} alphaTest={0.01} color={color} transparent opacity={0.8} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} />
     </points>
   );
 };
