@@ -1,0 +1,105 @@
+{
+ "voice": "bm_george:0.65+am_onyx:0.2+am_michael:0.15",
+ "speed": 1.12,
+ "pitch": 0.97,
+ "breath": true,
+ "clips": {
+  "RD": [
+   {
+    "start": 0.3,
+    "text": "At nine years old, Robert started making his own money.",
+    "speed": 1.15
+   },
+   {
+    "start": 3.81,
+    "text": "Literally.",
+    "speed": 0.95
+   },
+   {
+    "start": 5.12,
+    "text": "Melted toothpaste tubes. Plaster molds. A garage full of shiny nickels.",
+    "speed": 1.15
+   },
+   {
+    "start": 10.04,
+    "text": "Then his father walked in... and said one word.",
+    "speed": 1.15
+   },
+   {
+    "start": 13.15,
+    "text": "Counterfeit.",
+    "speed": 0.9
+   },
+   {
+    "start": 14.87,
+    "text": "So Robert went looking for a second father. His best friend's dad.",
+    "speed": 1.15
+   },
+   {
+    "start": 18.76,
+    "text": "He never finished eighth grade. But he was building an empire.",
+    "speed": 1.15
+   },
+   {
+    "start": 22.24,
+    "text": "Robert called him... Rich Dad.",
+    "speed": 0.98
+   },
+   {
+    "start": 24.74,
+    "text": "His real father, a professor with a PhD, always said: I can't afford it.",
+    "speed": 1.15
+   },
+   {
+    "start": 29.65,
+    "text": "Rich Dad banned that sentence. He asked: How can I afford it?",
+    "speed": 1.15
+   },
+   {
+    "start": 33.49,
+    "text": "One shuts your brain down. The other forces it to work.",
+    "speed": 1.15
+   },
+   {
+    "start": 37.23,
+    "text": "Then he hired the boys. Ten cents an hour. Then... nothing at all.",
+    "speed": 1.15
+   },
+   {
+    "start": 41.09,
+    "text": "The poor work for money. The rich make money work for them.",
+    "speed": 1.15
+   },
+   {
+    "start": 44.75,
+    "text": "And here is the rule that sold millions of copies.",
+    "speed": 1.15
+   },
+   {
+    "start": 47.79,
+    "text": "An asset puts money in your pocket. A liability takes it out.",
+    "speed": 1.15
+   },
+   {
+    "start": 51.72,
+    "text": "Your house? By that rule... it's a liability.",
+    "speed": 1.15
+   },
+   {
+    "start": 54.9,
+    "text": "Earn more. Spend more. Repeat. That's the rat race.",
+    "speed": 1.15
+   },
+   {
+    "start": 58.01,
+    "text": "So before you buy anything, ask Rich Dad's question.",
+    "speed": 1.15
+   },
+   {
+    "start": 61.49,
+    "text": "Is this an asset... or a liability?",
+    "speed": 0.95
+   }
+  ]
+ }
+}
